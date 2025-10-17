@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>创意动画展示 | Creative Animation Showcase</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;600&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="app">
+        <!-- Navigation Menu -->
+        <nav class="nav-menu">
+            <div class="nav-container">
+                <h1 class="logo">创意动画展示</h1>
+                <ul class="nav-items">
+                    <li><button class="nav-btn active" data-scene="particles">粒子星空</button></li>
+                    <li><button class="nav-btn" data-scene="geometry">几何万花筒</button></li>
+                    <li><button class="nav-btn" data-scene="cube3d">3D 立方体</button></li>
+                    <li><button class="nav-btn" data-scene="waves">流体波浪</button></li>
+                    <li><button class="nav-btn" data-scene="text">文字特效</button></li>
+                </ul>
+                <button class="menu-toggle" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </nav>
+
+        <!-- Scene Container -->
+        <div class="scene-container">
+            <!-- Particles Scene -->
+            <div class="scene active" id="particles-scene">
+                <canvas id="particles-canvas"></canvas>
+                <div class="scene-info">
+                    <h2 class="scene-title">粒子星空</h2>
+                    <p class="scene-description">移动鼠标与星空互动</p>
+                </div>
+            </div>
+
+            <!-- Geometry Scene -->
+            <div class="scene" id="geometry-scene">
+                <canvas id="geometry-canvas"></canvas>
+                <div class="scene-info">
+                    <h2 class="scene-title">几何万花筒</h2>
+                    <p class="scene-description">旋转的几何图形艺术</p>
+                </div>
+            </div>
+
+            <!-- 3D Cube Scene -->
+            <div class="scene" id="cube3d-scene">
+                <div id="cube3d-container"></div>
+                <div class="scene-info">
+                    <h2 class="scene-title">3D 立方体</h2>
+                    <p class="scene-description">拖动鼠标旋转立方体</p>
+                </div>
+            </div>
+
+            <!-- Waves Scene -->
+            <div class="scene" id="waves-scene">
+                <canvas id="waves-canvas"></canvas>
+                <div class="scene-info">
+                    <h2 class="scene-title">流体波浪</h2>
+                    <p class="scene-description">动态流体波浪效果</p>
+                </div>
+            </div>
+
+            <!-- Text Scene -->
+            <div class="scene" id="text-scene">
+                <canvas id="text-canvas"></canvas>
+                <div class="scene-info scene-info-centered">
+                    <h2 class="text-effect">CREATIVE</h2>
+                    <h2 class="text-effect-secondary">ANIMATIONS</h2>
+                </div>
+            </div>
+        </div>
+
+        <!-- Loading Screen -->
+        <div class="loading-screen">
+            <div class="loading-spinner"></div>
+            <p>加载中...</p>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script type="module" src="app.js"></script>
+</body>
+</html>
